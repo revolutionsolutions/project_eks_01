@@ -6,7 +6,7 @@ AI-powered infrastructure risk analysis.
 
 ## Architecture
 
-Developer
+Developer.
    ↓
 GitHub PR
    ↓
