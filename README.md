@@ -6,20 +6,36 @@ AI-powered infrastructure risk analysis.
 
 ## Architecture
 
-Developer.
+Developer
+
    ↓
+   
 GitHub PR
+
    ↓
+   
 Terraform Plan
+
    ↓
+	
 Security + Policy
+
    ↓
+	
 AI Validation
+
    ↓
+	
 PR Risk Report
+
    ↓
+	
 Approval
+
    ↓
+	
 Terraform Apply
+
    ↓
+	
 Amazon EKS
