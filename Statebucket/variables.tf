@@ -1,9 +1,9 @@
 # Environment
 variable "region" {
-    type = string
+  type = string
 }
 
 # Client Name
 variable "client_name" {
-    type = string  
+  type = string
 }
