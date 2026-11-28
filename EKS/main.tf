@@ -35,7 +35,7 @@ data "terraform_remote_state" "vpc" {
   backend = "s3"
 
   config = {
-    bucket = "state-bucket-for-projects-20260613"
+    bucket = "state-bucket-for-projects-20261128"
     key    = "yyy/vpc/terraform.tfstate"
     region = "us-east-1"
   }

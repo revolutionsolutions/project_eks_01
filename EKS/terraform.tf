@@ -2,7 +2,7 @@
 
 terraform {
   backend "s3" {
-    bucket = "state-bucket-for-projects-20260613"
+    bucket = "state-bucket-for-projects-20261128"
     key    = "yyy/eks/terraform.tfstate"
     region = "us-east-1"
   }
